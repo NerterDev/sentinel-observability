@@ -1,6 +1,6 @@
 {
   "retention_days": 30,
-  "updated_at": "2026-12-26T13:51:13.951939Z",
+  "updated_at": "2026-12-26T18:30:36.191092Z",
   "points": [
     {
       "timestamp": "2026-11-26T20:37:21.551856Z",
@@ -2350,6 +2350,33 @@
       "checkout_success": false,
       "total_duration_ms": null,
       "incident_id": "INC-blukk-FATAL-1798293073"
+    },
+    {
+      "timestamp": "2026-12-26T18:30:36.191092Z",
+      "site_id": "txrace",
+      "status": "CRITICAL",
+      "ttfb_ms": null,
+      "checkout_success": false,
+      "total_duration_ms": null,
+      "incident_id": "INC-txrace-FATAL-1798309836"
+    },
+    {
+      "timestamp": "2026-12-26T18:30:36.191092Z",
+      "site_id": "artabrian",
+      "status": "CRITICAL",
+      "ttfb_ms": null,
+      "checkout_success": false,
+      "total_duration_ms": null,
+      "incident_id": "INC-artabrian-FATAL-1798309836"
+    },
+    {
+      "timestamp": "2026-12-26T18:30:36.191092Z",
+      "site_id": "blukk",
+      "status": "CRITICAL",
+      "ttfb_ms": null,
+      "checkout_success": false,
+      "total_duration_ms": null,
+      "incident_id": "INC-blukk-FATAL-1798309836"
     }
   ]
 }
